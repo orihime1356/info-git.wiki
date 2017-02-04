@@ -34,9 +34,10 @@ En esta carpeta se pueden crear mas páginas al igual que con la interfas grafic
 
 ------  
 
-También se puedes agregar headers y footers 
+También se puedes agregar footers y barras laterales asi como emojis :+1: :sa: :package: .  
+Cada cambio que hayas realizado se guarda el historia de estos como se  hacen cambios con el repositorio.  
 
-
-
+Páginas consultadas : 
++[https://help.github.com/articles/about-github-wikis/](https://help.github.com/articles/about-github-wikis/)
 
 
