@@ -33,9 +33,9 @@ En este se crea una nueva carpeta llamada  **_turepositorio_.wiki**
 En esta carpeta se pueden crear mas páginas al igual que con la interfas grafica
 
 ------  
-
-También se puedes agregar footers y barras laterales asi como emojis :+1: :sa: :package: .  
-Cada cambio que hayas realizado se guarda el historia de estos como se  hacen cambios con el repositorio.  
+Como se ve la visualización es como una pagina web y se pueden agregar links,imagenes y emojis(:+1: :sa: :package: ).
+También se puedes agregar footers y barras laterales asi como paginas nuevas.  
+Cada cambio que hayas realizado se guarda el historia de estos como cuando se hacen cambios con los archivos del repositorio junto con su comenatio de cambio.  
 
 Páginas consultadas :  
 + [https://help.github.com/articles/about-github-wikis/](https://help.github.com/articles/about-github-wikis/)  
