@@ -9,10 +9,10 @@ Y con la ayuda de **Markdown** nos permite crear archivos con una sintaxis senci
 
 ###Primeros pasos
 Hay dos formas de manejar y editar la wiki
-* [Con interfas en línea](#Enlinea)
+* [[Con interfas en línea|Enlinea]]
 * [Localmente con la aplicación para escritorio o lineas de comando.](#comando)
 
 <h4 id="Enlinea">Con interfas en linea</h4>
 1 | Abres  la pagina de tu repositorio  
-2 | Te diriges a la pestaña que dice wiki ![pestanawiki](pwiki.png)
+2 | Te diriges a la pestaña que dice wiki ![pestanawiki](imagenespwiki.png)
 
