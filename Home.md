@@ -1,9 +1,18 @@
-#Curso-git-2017     
-##_Como usar Wiki en github_.
+#_Curso-git-2017_     
+###Como usar Wiki en github.
 
-El uso  de un **Wiki** en github es poder compartir información más detallada sobre nuestro repositorio.
+El uso  de una **Wiki** en github es poder compartir información/documentación más detallada sobre nuestro repositorio.
+En cambio un archivo **README.md**, sólo describe una sencilla información de este mismo.
 
-En cambio un archivo **README.md**, sólo describe una sencilla descripción de este mismo.
+Y con la ayuda de **Markdown** nos permite crear archivos con una sintaxis sencilla que al mostrarla en la wiki el contenido de esta es mas amigable para el usuario. 
 
 
-##Primeros pasos
+###Primeros pasos
+Hay dos formas de manejar y editar la wiki
+* [Con interfas en línea](#Enlinea)
+* [Localmente con la aplicación para escritorio o lineas de comando.](#comando)
+
+<h4 id="Enlinea">Con interfas en linea</h4>
+1 | Abres  la pagina de tu repositorio  
+2 | Te diriges a la pestaña que dice wiki ![pestanawiki](pwiki.png)
+
