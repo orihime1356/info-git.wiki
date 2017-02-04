@@ -13,7 +13,7 @@ Hay dos formas de manejar y editar la wiki
 * [Localmente con la aplicación para escritorio o lineas de comando.](#comando)  
 
 ---------------
-<h4 id="Enlinea">Con interfas en linea</h4>
+<h4 name="Enlinea">Con interfas en linea</h4>
 1 | Abres  la pagina de tu repositorio  
 2 | Te diriges a la pestaña que dice wiki  
  ![wiki](https://github.com/orihime1356/info-git/blob/master/imagenes/pwiki.jpg)  
@@ -22,7 +22,7 @@ Hay dos formas de manejar y editar la wiki
 
 _¡listo!_ ahora puedes agregar la sintaxis de markdown y ver como va quedando.
 
-<h4 id="coamdno">Localmente con la aplicación para escritorio o lineas de comando</h4>
+<h4 name="coamdno">Localmente con la aplicación para escritorio o lineas de comando</h4>
 svdjkbv  kdsjfnvkdsjf  jjdfsnvsok  jkdnf  kdfn  kdnf ofjo okjerok    kjdfsn  okfnv  kjdsnfv
 
 
