@@ -22,7 +22,21 @@ Hay dos formas de manejar y editar la wiki
 
 _¡listo!_ ahora puedes agregar la sintaxis de markdown y ver como va quedando.
 
-<h4 name="coamdno">Localmente con la aplicación para escritorio o lineas de comando</h4>
-svdjkbv  kdsjfnvkdsjf  jjdfsnvsok  jkdnf  kdfn  kdnf ofjo okjerok    kjdfsn  okfnv  kjdsnfv
+<h4 name="comando">Localmente con la aplicación para escritorio o lineas de comando</h4>
+Para la aplicación del escritorio basta con clonaro, lo mismo para la linea de comandos con la siguiente sintaxis:
+~~~~~~
+$ git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.wiki.git
+~~~~~~  
+
+
+En este se crea una nueva carpeta llamada  **_turepositorio_.wiki**  
+En esta carpeta se pueden crear mas páginas al igual que con la interfas grafica
+
+------  
+
+También se puedes agregar headers y footers 
+
+
+
 
 
