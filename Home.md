@@ -14,5 +14,7 @@ Hay dos formas de manejar y editar la wiki
 
 <h4 id="Enlinea">Con interfas en linea</h4>
 1 | Abres  la pagina de tu repositorio  
-2 | Te diriges a la pestaña que dice  ![wiki](info-git/imagenes/pwiki.jpg) 
+2 | Te diriges a la pestaña que dice  ![wiki](https://github.com/orihime1356/info-git/imagenes/pwiki.jpg)  
+
+
 
