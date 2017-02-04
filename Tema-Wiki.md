@@ -33,7 +33,7 @@ En este se crea una nueva carpeta llamada  **_turepositorio_.wiki**
 En esta carpeta se pueden crear mas páginas al igual que con la interfas grafica
 
 ------  
-Como se ve la visualización es como una pagina web y se pueden agregar links,imagenes y emojis(:+1: :sa: :package: ).
+Como se ve la visualización es como una pagina web y se pueden agregar links,imagenes y emojis(:+1: :sa: :package: ).etc.
 También se puedes agregar footers y barras laterales asi como paginas nuevas.  
 Cada cambio que hayas realizado se guarda el historia de estos como cuando se hacen cambios con los archivos del repositorio junto con su comenatio de cambio.  
 
